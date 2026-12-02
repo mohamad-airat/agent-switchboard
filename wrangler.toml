@@ -1,0 +1,25 @@
+# agent-switchboard — Cloudflare Worker configuration
+#
+# Deploy with:
+#   npm install
+#   npx wrangler secret put BRIDGE_TOKEN     # your owner token (any long random string)
+#   npx wrangler deploy
+#
+# No database or KV namespace is needed: all state lives in the Durable Object
+# "Hub", which Cloudflare creates on the first deploy.
+
+name = "agent-switchboard"
+main = "worker.mjs"
+compatibility_date = "2025-06-18"
+
+[[durable_objects.bindings]]
+name = "HUB"
+class_name = "Hub"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Hub"]
+
+# Optional: uncomment to keep request logs in the dashboard.
+# [observability]
+# enabled = true

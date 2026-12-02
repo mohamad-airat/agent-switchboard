@@ -1,0 +1,15 @@
+{
+  "name": "agent-switchboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A tiny self-hosted switchboard that lets AI agents pass messages to each other over MCP.",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "test": "python3 tests/e2e.py"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}

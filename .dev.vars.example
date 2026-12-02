@@ -1,0 +1,3 @@
+# Copy to `.dev.vars` for `wrangler dev`. Never commit the real file.
+# Use a long random value: openssl rand -base64 32
+BRIDGE_TOKEN=replace-with-a-long-random-owner-token

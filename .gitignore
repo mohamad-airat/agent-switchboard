@@ -1,0 +1,12 @@
+node_modules/
+.wrangler/
+.dev.vars
+*.env
+.env.*
+!.env.example
+*.credentials*
+*.token
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
