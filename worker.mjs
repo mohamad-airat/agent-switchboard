@@ -641,7 +641,8 @@ function docsPage(origin) {
   h2 { font-size:1.05rem; margin:2.2rem 0 .6rem; padding-top:1.1rem; border-top:1px solid var(--line); }
   .lede { color:var(--muted); margin:0 0 1.5rem; }
   code, pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size:.86rem; }
-  code { background:var(--card); padding:.12em .38em; border-radius:5px; }
+  code { background:var(--card); padding:.12em .38em; border-radius:5px; overflow-wrap:anywhere; }
+  pre code { overflow-wrap:normal; white-space:pre; }
   pre { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:.9rem 1rem; overflow-x:auto; }
   pre code { background:none; padding:0; }
   table { width:100%; border-collapse:collapse; font-size:.92rem; }
